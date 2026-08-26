@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Verify Identity | SecureID</title>
+
+    <link rel="stylesheet" href="/css/choose-method.css" />
+  </head>
+
+  <body>
+    <main class="choose-page">
+      <!-- =========================================
+           LEFT BRAND PANEL - DESKTOP ONLY
+      ========================================== -->
+
+      <section class="brand-panel">
+        <div class="brand-content">
+          <!-- SECUREID BRAND ICON -->
+
+          <div class="brand-icon" id="brandIcon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <!-- Shield -->
+
+              <path
+                class="shield"
+                d="M12 2L4 5v6c0 5.25 3.4 9.96 8 11 4.6-1.04 8-5.75 8-11V5l-8-3z"
+              ></path>
+
+              <!-- Check -->
+
+              <path class="check" d="M9.5 12l1.7 1.7 3.6-3.8"></path>
+            </svg>
+          </div>
+
+          <h1>SecureID</h1>
+
+          <p>
+            Secure access<br />
+            to your account.
+          </p>
+        </div>
+
+        <!-- FOOTER -->
+
+        <div class="brand-footer">© 2026 SecureID. All rights reserved.</div>
+      </section>
+
+      <!-- =========================================
+           RIGHT CONTENT
+      ========================================== -->
+
+      <section class="choose-section">
+        <div class="choose-card">
+          <!-- =====================================
+               MOBILE LOGO
+          ====================================== -->
+
+          <div class="mobile-logo" id="mobileLogo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                class="mobile-shield"
+                d="M12 2L4 5v6c0 5.25 3.4 9.96 8 11 4.6-1.04 8-5.75 8-11V5l-8-3z"
+              ></path>
+
+              <path class="mobile-check" d="M9.5 12l1.7 1.7 3.6-3.8"></path>
+            </svg>
+          </div>
+
+          <!-- =====================================
+               DESKTOP SECURITY ICON
+          ====================================== -->
+
+          <div class="security-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <!-- Shield -->
+
+              <path
+                class="security-shield"
+                d="M12 2L4 5v6c0 5.25 3.4 9.96 8 11 4.6-1.04 8-5.75 8-11V5l-8-3z"
+              ></path>
+
+              <!-- Check -->
+
+              <path class="security-check" d="M9.5 12l1.7 1.7 3.6-3.8"></path>
+            </svg>
+          </div>
+
+          <!-- =====================================
+               HEADING
+          ====================================== -->
+
+          <h2>Verify your identity</h2>
+
+          <p class="choose-subtitle">Choose a method to continue</p>
+
+          <!-- =====================================
+               ERROR
+          ====================================== -->
+
+          <div
+            id="errorMessage"
+            class="error-message"
+            role="alert"
+            aria-live="polite"
+          ></div>
+
+          <!-- =====================================
+               METHOD FORM
+          ====================================== -->
+
+          <form id="methodForm">
+            <!-- ===================================
+                 EMAIL OTP
+            ==================================== -->
+
+            <label class="method-card selected">
+              <input type="radio" name="method" value="email" checked />
+
+              <div class="method-icon email-icon">✉</div>
+
+              <div class="method-content">
+                <strong> Email OTP </strong>
+
+                <span> Receive a code on your email </span>
+              </div>
+
+              <span class="radio"></span>
+            </label>
+
+            <!-- ===================================
+                 SMS OTP
+            ==================================== -->
+
+            <label class="method-card">
+              <input type="radio" name="method" value="sms" />
+
+              <div class="method-icon sms-icon">💬</div>
+
+              <div class="method-content">
+                <strong> SMS OTP </strong>
+
+                <span> Receive a code on your mobile </span>
+              </div>
+
+              <span class="radio"></span>
+            </label>
+
+            <!-- ===================================
+                 AUTHENTICATOR
+            ==================================== -->
+
+            <label class="method-card">
+              <input type="radio" name="method" value="authenticator" />
+
+              <div class="method-icon auth-icon">🔐</div>
+
+              <div class="method-content">
+                <strong> Authenticator App </strong>
+
+                <span> Use code from authenticator app </span>
+              </div>
+
+              <span class="radio"></span>
+            </label>
+
+            <!-- ===================================
+                 CONTINUE BUTTON
+            ==================================== -->
+
+            <button type="submit" id="continueButton" class="continue-button">
+              <span id="continueText"> Continue </span>
+
+              <span id="loader" class="loader" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <!-- =====================================
+               BACK
+          ====================================== -->
+
+          <a href="/login.html" class="back-link"> ← Back to login </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="/js/choose-method.js"></script>
+  </body>
+</html>

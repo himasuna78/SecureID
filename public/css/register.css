@@ -1,0 +1,1122 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+  min-height: 100vh;
+
+  font-family: Inter, Arial, Helvetica, sans-serif;
+
+  background: #ffffff;
+
+  color: #111827;
+}
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.register-page {
+  min-height: 100vh;
+
+  width: 100%;
+
+  background: #ffffff;
+}
+
+/* =====================================================
+   TOP HEADER
+===================================================== */
+
+.top-header {
+  width: 100%;
+
+  height: 72px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 0 42px;
+
+  background: #ffffff;
+}
+
+/* =====================================================
+   BRAND LOGO
+===================================================== */
+
+.brand-logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #111827;
+
+  text-decoration: none;
+}
+
+/* =====================================================
+   BRAND ICON
+===================================================== */
+
+.brand-icon {
+  width: 28px;
+
+  height: 28px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 7px;
+
+  background: #eef2ff;
+
+  font-size: 15px;
+}
+
+/* =====================================================
+   BRAND NAME
+===================================================== */
+
+.brand-name {
+  font-size: 15px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.2px;
+}
+
+/* =====================================================
+   MAIN SECTION
+===================================================== */
+
+.register-section {
+  width: 100%;
+
+  min-height: calc(100vh - 72px);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: flex-start;
+
+  padding: 20px 30px 35px;
+
+  background: #ffffff;
+}
+
+/* =====================================================
+   REGISTER CARD
+===================================================== */
+
+.register-card {
+  width: 100%;
+
+  max-width: 850px;
+
+  margin: 0 auto;
+}
+
+/* =====================================================
+   PROGRESS
+===================================================== */
+
+.progress {
+  width: 100%;
+
+  max-width: 410px;
+
+  margin: 0 auto 38px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+/* =====================================================
+   STEP
+===================================================== */
+
+.step {
+  width: 28px;
+
+  height: 28px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1px solid #d9deea;
+
+  background: #ffffff;
+
+  color: #9ca3af;
+
+  font-size: 11px;
+
+  font-weight: 600;
+}
+
+/* ACTIVE STEP */
+
+.step.active {
+  background: #294bdc;
+
+  border-color: #294bdc;
+
+  color: #ffffff;
+
+  box-shadow: 0 3px 9px rgba(41, 75, 220, 0.22);
+}
+
+/* =====================================================
+   STEP LINE
+===================================================== */
+
+.step-line {
+  height: 1px;
+
+  flex: 1;
+
+  background: #e1e5ec;
+
+  max-width: 75px;
+}
+
+/* ACTIVE LINE */
+
+.step-line.active-line {
+  background: #294bdc;
+}
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.heading {
+  margin-bottom: 30px;
+
+  text-align: left;
+}
+
+.heading h1 {
+  margin-bottom: 7px;
+
+  color: #111827;
+
+  font-size: 26px;
+
+  line-height: 1.25;
+
+  font-weight: 700;
+
+  letter-spacing: -0.4px;
+}
+
+.heading p {
+  color: #6b7280;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+/* =====================================================
+   ERROR / SUCCESS
+===================================================== */
+
+.error-message,
+.success-message {
+  display: none;
+
+  width: 100%;
+
+  margin-bottom: 18px;
+
+  padding: 11px 14px;
+
+  border-radius: 6px;
+
+  font-size: 11px;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+.error-message.show {
+  display: block;
+
+  color: #dc2626;
+
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+}
+
+.success-message.show {
+  display: block;
+
+  color: #047857;
+
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+}
+
+/* =====================================================
+   TWO COLUMN FORM
+===================================================== */
+
+.registration-layout {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  column-gap: 34px;
+
+  align-items: start;
+}
+
+/* =====================================================
+   LEFT FORM COLUMN
+===================================================== */
+
+.form-column {
+  width: 100%;
+}
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.form-group {
+  width: 100%;
+
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #374151;
+
+  font-size: 11px;
+
+  font-weight: 600;
+}
+
+/* =====================================================
+   NORMAL INPUT
+===================================================== */
+
+.input-wrapper {
+  position: relative;
+
+  width: 100%;
+}
+
+.input-wrapper input {
+  width: 100%;
+
+  height: 43px;
+
+  padding: 0 13px;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 5px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.input-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+.input-wrapper input:focus {
+  border-color: #294bdc;
+
+  box-shadow: 0 0 0 3px rgba(41, 75, 220, 0.07);
+}
+
+/* =====================================================
+   PHONE
+===================================================== */
+
+.phone-wrapper {
+  width: 100%;
+
+  height: 43px;
+
+  display: flex;
+
+  overflow: hidden;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 5px;
+
+  background: #ffffff;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.phone-wrapper:focus-within {
+  border-color: #294bdc;
+
+  box-shadow: 0 0 0 3px rgba(41, 75, 220, 0.07);
+}
+
+/* COUNTRY */
+
+.country-code {
+  width: 65px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  border-right: 1px solid #e5e7eb;
+
+  background: #fafafa;
+
+  color: #374151;
+
+  font-size: 11px;
+
+  font-weight: 500;
+}
+
+.country-arrow {
+  color: #6b7280;
+
+  font-size: 9px;
+}
+
+/* PHONE INPUT */
+
+.phone-wrapper input {
+  flex: 1;
+
+  min-width: 0;
+
+  height: 100%;
+
+  border: none;
+
+  outline: none;
+
+  padding: 0 13px;
+
+  background: transparent;
+
+  color: #111827;
+
+  font-family: inherit;
+
+  font-size: 11px;
+}
+
+.phone-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+.password-wrapper {
+  position: relative;
+
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+
+  height: 43px;
+
+  padding: 0 43px 0 13px;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 5px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.password-wrapper input::placeholder {
+  color: #9ca3af;
+
+  letter-spacing: 2px;
+}
+
+.password-wrapper input:focus {
+  border-color: #294bdc;
+
+  box-shadow: 0 0 0 3px rgba(41, 75, 220, 0.07);
+}
+
+/* =====================================================
+   PASSWORD TOGGLE
+===================================================== */
+
+.password-toggle {
+  position: absolute;
+
+  right: 12px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 25px;
+
+  height: 25px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #6b7280;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: #294bdc;
+}
+
+/* =====================================================
+   RIGHT COLUMN
+===================================================== */
+
+.requirements-column {
+  width: 100%;
+}
+
+/* =====================================================
+   PASSWORD REQUIREMENTS
+===================================================== */
+
+.password-requirements {
+  width: 100%;
+
+  min-height: 145px;
+
+  padding: 17px 18px;
+
+  border: 1px solid #e2e6ee;
+
+  border-radius: 7px;
+
+  background: #fafbfe;
+}
+
+/* TITLE */
+
+.requirements-title {
+  margin-bottom: 20px;
+
+  color: #374151;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+/* =====================================================
+   REQUIREMENT
+===================================================== */
+
+.requirement {
+  min-height: 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 19px;
+
+  color: #6b7280;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+
+  transition: color 0.2s ease;
+}
+
+/* CHECK CIRCLE */
+
+.requirement-icon {
+  width: 16px;
+
+  height: 16px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #dcfce7;
+
+  color: #16a34a;
+
+  font-size: 9px;
+
+  font-weight: 700;
+}
+
+/* VALID */
+
+.requirement.valid {
+  color: #059669;
+}
+
+.requirement.valid .requirement-icon {
+  background: #dcfce7;
+
+  color: #059669;
+}
+
+/* =====================================================
+   TERMS
+===================================================== */
+
+.terms {
+  width: 100%;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 8px;
+
+  margin-top: 35px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  line-height: 1.55;
+
+  cursor: pointer;
+}
+
+.terms input {
+  width: 14px;
+
+  height: 14px;
+
+  flex-shrink: 0;
+
+  margin-top: 1px;
+
+  accent-color: #294bdc;
+
+  cursor: pointer;
+}
+
+.terms-text {
+  display: block;
+}
+
+.terms a {
+  color: #294bdc;
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.terms a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================
+   REGISTER BUTTON
+===================================================== */
+
+.register-button {
+  width: 100%;
+
+  height: 45px;
+
+  margin-top: 5px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background: linear-gradient(90deg, #294bdc 0%, #2443cf 100%);
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.register-button:hover {
+  box-shadow: 0 8px 20px rgba(41, 75, 220, 0.22);
+}
+
+.register-button:active {
+  transform: scale(0.99);
+}
+
+.register-button:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+/* =====================================================
+   LOADER
+===================================================== */
+
+.loader {
+  display: none;
+
+  width: 14px;
+
+  height: 14px;
+
+  margin-left: 7px;
+
+  border: 2px solid rgba(255, 255, 255, 0.4);
+
+  border-top-color: #ffffff;
+
+  border-radius: 50%;
+
+  animation: registerSpin 0.7s linear infinite;
+}
+
+.register-button.loading .loader {
+  display: inline-block;
+}
+
+@keyframes registerSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================================
+   LOGIN
+===================================================== */
+
+.login-text {
+  margin-top: 17px;
+
+  text-align: center;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  line-height: 1.5;
+}
+
+.login-text a {
+  color: #294bdc;
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.page-footer {
+  margin-top: 22px;
+
+  text-align: center;
+
+  color: #9ca3af;
+
+  font-size: 8px;
+
+  line-height: 1.5;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 850px) {
+  .register-card {
+    max-width: 720px;
+  }
+
+  .registration-layout {
+    column-gap: 24px;
+  }
+
+  .top-header {
+    padding-left: 28px;
+
+    padding-right: 28px;
+  }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+  .top-header {
+    height: 62px;
+
+    padding: 0 20px;
+  }
+
+  .register-section {
+    min-height: calc(100vh - 62px);
+
+    padding: 20px 20px 30px;
+  }
+
+  .register-card {
+    max-width: 440px;
+  }
+
+  .progress {
+    max-width: 350px;
+
+    margin-bottom: 30px;
+  }
+
+  .step {
+    width: 26px;
+
+    height: 26px;
+  }
+
+  .step-line {
+    max-width: 50px;
+  }
+
+  .heading {
+    text-align: center;
+
+    margin-bottom: 25px;
+  }
+
+  .heading h1 {
+    font-size: 22px;
+  }
+
+  .heading p {
+    font-size: 11px;
+  }
+
+  .registration-layout {
+    grid-template-columns: 1fr;
+
+    row-gap: 0;
+  }
+
+  .form-group {
+    margin-bottom: 16px;
+  }
+
+  .requirements-column {
+    margin-top: 2px;
+  }
+
+  .password-requirements {
+    min-height: auto;
+  }
+
+  .terms {
+    margin-top: 17px;
+  }
+
+  .register-button {
+    height: 44px;
+
+    margin-top: 24px;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+  .top-header {
+    padding: 0 16px;
+  }
+
+  .register-section {
+    padding: 18px 15px 28px;
+  }
+
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .progress {
+    max-width: 310px;
+  }
+
+  .step {
+    width: 24px;
+
+    height: 24px;
+
+    font-size: 9px;
+  }
+
+  .step-line {
+    max-width: 38px;
+  }
+
+  .heading h1 {
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   SECUREID CORNER LOGO
+========================================= */
+
+.corner-logo {
+  position: fixed;
+
+  top: 24px;
+  left: 28px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+
+  z-index: 1000;
+
+  user-select: none;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* =========================================
+   LOGO ICON
+========================================= */
+
+.corner-logo-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eef2ff;
+
+  border: 1px solid #dbe4ff;
+
+  box-shadow: 0 5px 18px rgba(41, 69, 216, 0.1);
+}
+
+/* =========================================
+   SHIELD
+========================================= */
+
+.corner-logo-shield {
+  width: 27px;
+  height: 27px;
+
+  display: block;
+}
+
+/* =========================================
+   SECUREID TEXT
+========================================= */
+
+.corner-logo-text {
+  color: #111827;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.4px;
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.corner-logo:hover {
+  transform: translateY(-1px);
+}
+
+.corner-logo:hover .corner-logo-icon {
+  box-shadow: 0 7px 22px rgba(41, 69, 216, 0.16);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .corner-logo {
+    top: 16px;
+    left: 18px;
+
+    gap: 8px;
+  }
+
+  .corner-logo-icon {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 11px;
+  }
+
+  .corner-logo-shield {
+    width: 24px;
+    height: 24px;
+  }
+
+  .corner-logo-text {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .corner-logo {
+    top: 13px;
+    left: 14px;
+  }
+
+  .corner-logo-icon {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 10px;
+  }
+
+  .corner-logo-shield {
+    width: 22px;
+    height: 22px;
+  }
+
+  .corner-logo-text {
+    font-size: 14px;
+  }
+}

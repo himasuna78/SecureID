@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MFA Setup | SecureID</title>
+
+    <link rel="stylesheet" href="/css/mfa-setup.css" />
+  </head>
+
+  <body>
+    <!-- =========================================
+       SECUREID CORNER BRAND
+  ========================================== -->
+
+    <header class="corner-brand">
+      <!-- SecureID Corner Logo -->
+      <a href="/register.html" class="corner-logo" aria-label="SecureID Home">
+        <span class="corner-logo-icon">
+          <svg
+            class="corner-logo-shield"
+            viewBox="0 0 64 64"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <!-- Shield -->
+            <path
+              d="
+          M32 5
+          L51 12
+          V28
+          C51 41 43 52 32 58
+          C21 52 13 41 13 28
+          V12
+          Z
+        "
+              fill="#2945d8"
+            />
+
+            <!-- Check -->
+            <path
+              d="
+          M22 31
+          L28 37
+          L43 21
+        "
+              fill="none"
+              stroke="#ffffff"
+              stroke-width="6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+
+        <span class="corner-logo-text">SecureID</span>
+      </a>
+    </header>
+
+    <!-- =========================================
+       MAIN MFA PAGE
+  ========================================== -->
+
+    <main class="mfa-page">
+      <section class="mfa-section">
+        <div class="mfa-card">
+          <!-- =====================================
+             MFA SECURITY ICON
+        ====================================== -->
+
+          <div id="mfaIcon" class="security-icon" aria-hidden="true">
+            <svg
+              class="mfa-svg"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Shield -->
+
+              <path
+                d="
+                M12 3
+                L5 6
+                V11
+                C5 15.5 7.8 19
+                12 21
+                C16.2 19 19 15.5 19 11
+                V6
+                Z
+              "
+              />
+
+              <!-- Check -->
+
+              <path d="M8.5 12L10.8 14.3L15.5 9.6" />
+            </svg>
+          </div>
+
+          <!-- =====================================
+             HEADING
+        ====================================== -->
+
+          <h1>Set up MFA</h1>
+
+          <p class="mfa-subtitle">
+            Add an extra layer of security to your account
+          </p>
+
+          <!-- =====================================
+             ERROR MESSAGE
+        ====================================== -->
+
+          <div
+            id="errorMessage"
+            class="message error-message"
+            role="alert"
+          ></div>
+
+          <!-- =====================================
+             SUCCESS MESSAGE
+        ====================================== -->
+
+          <div
+            id="successMessage"
+            class="message success-message"
+            role="status"
+          ></div>
+
+          <!-- =====================================
+             SECURITY INFORMATION
+        ====================================== -->
+
+          <div class="mfa-info">
+            <div class="info-icon" aria-hidden="true">✓</div>
+
+            <div class="info-content">
+              <h2>Protect your account</h2>
+
+              <p>
+                Multi-factor authentication adds an extra layer of protection
+                even if your password is compromised.
+              </p>
+            </div>
+          </div>
+
+          <!-- =====================================
+             AUTHENTICATOR APP CARD
+        ====================================== -->
+
+          <div class="setup-card">
+            <div class="setup-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <!-- Lock -->
+
+                <rect x="5" y="10" width="14" height="11" rx="2" />
+
+                <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+
+                <circle cx="12" cy="15" r="1.2" />
+
+                <path d="M12 16.2V18" />
+              </svg>
+            </div>
+
+            <div class="setup-content">
+              <strong> Authenticator App </strong>
+
+              <span>
+                Use Google Authenticator, Microsoft Authenticator, Authy, or
+                another compatible app.
+              </span>
+            </div>
+          </div>
+
+          <!-- =====================================
+             QR CODE SECTION
+        ====================================== -->
+
+          <section id="qrSection" class="qr-section">
+            <p class="qr-title">
+              Scan this QR code with your authenticator app
+            </p>
+
+            <!-- QR CODE -->
+
+            <div id="qrContainer" class="qr-code">
+              <div class="qr-placeholder">
+                <span class="qr-loader"></span>
+
+                <span> Generating QR code... </span>
+              </div>
+            </div>
+
+            <!-- MANUAL KEY -->
+
+            <p class="manual-title">
+              Can't scan? Enter this setup key manually
+            </p>
+
+            <div class="key-row">
+              <div id="setupKey" class="secret-key">Generating...</div>
+
+              <button type="button" id="copyKeyButton" class="copy-button">
+                Copy
+              </button>
+            </div>
+          </section>
+
+          <!-- =====================================
+             VERIFICATION FORM
+        ====================================== -->
+
+          <form id="mfaForm" novalidate>
+            <label for="mfaCode" class="code-label">
+              Enter the 6-digit code from your app
+            </label>
+
+            <div class="input-container">
+              <input
+                type="text"
+                id="mfaCode"
+                name="mfaCode"
+                class="mfa-input"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                maxlength="6"
+                placeholder="000000"
+                aria-label="6 digit MFA verification code"
+              />
+            </div>
+
+            <!-- CODE ERROR -->
+
+            <div id="codeError" class="code-error"></div>
+          </form>
+
+          <p class="setup-required-note">
+            MFA setup is required to complete registration.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================
+       JAVASCRIPT
+  ========================================== -->
+
+    <script src="/js/mfa-setup.js"></script>
+  </body>
+</html>

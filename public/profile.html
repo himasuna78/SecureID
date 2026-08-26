@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Profile | SecureID</title>
+
+    <link rel="stylesheet" href="/css/profile.css" />
+  </head>
+
+  <body>
+    <main class="profile-page">
+      <!-- =================================
+         LEFT BRAND PANEL
+    ================================== -->
+
+      <section class="brand-panel">
+        <div class="brand-content">
+          <div class="brand-icon">🔐</div>
+
+          <h1>SecureID</h1>
+
+          <p>
+            Your secure account<br />
+            dashboard.
+          </p>
+        </div>
+
+        <div class="brand-footer">© 2026 SecureID. All rights reserved.</div>
+      </section>
+
+      <!-- =================================
+         PROFILE SECTION
+    ================================== -->
+
+      <section class="profile-section">
+        <div class="profile-card">
+          <!-- Mobile Logo -->
+
+          <div class="mobile-logo">🔐</div>
+
+          <!-- Header -->
+
+          <div class="profile-header">
+            <div class="profile-avatar">👤</div>
+
+            <div>
+              <h2 id="profileName">Loading...</h2>
+
+              <p id="profileEmail">Loading...</p>
+            </div>
+          </div>
+
+          <!-- Security Status -->
+
+          <div class="security-status">
+            <div class="status-icon">✓</div>
+
+            <div class="status-content">
+              <h3>Account secured</h3>
+
+              <p>Your account has been successfully authenticated.</p>
+            </div>
+          </div>
+
+          <!-- Account Information -->
+
+          <div class="info-section">
+            <h3>Account information</h3>
+
+            <div class="info-row">
+              <span> Full name </span>
+
+              <strong id="fullName"> — </strong>
+            </div>
+
+            <div class="info-row">
+              <span> Email </span>
+
+              <strong id="email"> — </strong>
+            </div>
+
+            <div class="info-row">
+              <span> Phone </span>
+
+              <strong id="phone"> — </strong>
+            </div>
+
+            <div class="info-row">
+              <span> Email verified </span>
+
+              <strong id="emailVerified" class="verified"> ✓ Verified </strong>
+            </div>
+
+            <div class="info-row">
+              <span> Mobile verified </span>
+
+              <strong id="phoneVerified" class="verified"> ✓ Verified </strong>
+            </div>
+
+            <div class="info-row">
+              <span> MFA </span>
+
+              <strong id="mfaStatus" class="verified"> ✓ Enabled </strong>
+            </div>
+          </div>
+
+          <!-- Logout -->
+
+          <button type="button" id="logoutButton" class="logout-button">
+            <span id="logoutButtonText"> Logout </span>
+
+            <span id="logoutLoader" class="loader"></span>
+          </button>
+
+          <!-- Error -->
+
+          <div id="errorMessage" class="error-message"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/profile.js"></script>
+  </body>
+</html>

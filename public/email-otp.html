@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Email Verification | SecureID</title>
+
+    <link rel="stylesheet" href="/css/email-otp.css" />
+  </head>
+
+  <body>
+    <!-- =================================================
+         PAGE
+    ================================================== -->
+
+    <main class="otp-page">
+      <!-- =================================================
+           TOP HEADER
+      ================================================== -->
+
+      <header class="top-header">
+        <!-- SecureID Corner Logo -->
+        <a href="/register.html" class="corner-logo" aria-label="SecureID Home">
+          <span class="corner-logo-icon">
+            <svg
+              class="corner-logo-shield"
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <!-- Shield -->
+              <path
+                d="
+          M32 5
+          L51 12
+          V28
+          C51 41 43 52 32 58
+          C21 52 13 41 13 28
+          V12
+          Z
+        "
+                fill="#2945d8"
+              />
+
+              <!-- Check -->
+              <path
+                d="
+          M22 31
+          L28 37
+          L43 21
+        "
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+
+          <span class="corner-logo-text">SecureID</span>
+        </a>
+      </header>
+
+      <!-- =================================================
+           MAIN CONTENT
+      ================================================== -->
+
+      <section class="otp-section">
+        <div class="otp-card">
+          <!-- =================================================
+               PROGRESS STEPS
+          ================================================== -->
+
+          <div class="progress">
+            <div class="step completed">
+              <span>1</span>
+            </div>
+
+            <div class="step-line completed"></div>
+
+            <div class="step active">
+              <span>2</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="step">
+              <span>3</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="step">
+              <span>4</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="step">
+              <span>5</span>
+            </div>
+          </div>
+
+          <!-- =================================================
+               VERIFICATION ICON
+          ================================================== -->
+
+          <div
+            id="verificationIcon"
+            class="verification-icon email-icon"
+            aria-hidden="true"
+          >
+            ✉
+          </div>
+
+          <!-- =================================================
+               HEADING
+          ================================================== -->
+
+          <h1>Verify your email</h1>
+
+          <p class="otp-subtitle">We have sent a 6-digit code to</p>
+
+          <!-- EMAIL -->
+          <div id="emailDisplay" class="email-display">
+            your registered email
+          </div>
+
+          <!-- =================================================
+               ERROR
+          ================================================== -->
+
+          <div id="errorMessage" class="error-message" role="alert"></div>
+
+          <!-- =================================================
+               SUCCESS
+          ================================================== -->
+
+          <div id="successMessage" class="success-message" role="status"></div>
+
+          <!-- =================================================
+               OTP FORM
+          ================================================== -->
+
+          <form id="otpForm">
+            <div class="otp-inputs" id="otpInputs">
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                autocomplete="one-time-code"
+                class="otp-input"
+                aria-label="OTP digit 1"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="OTP digit 2"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="OTP digit 3"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="OTP digit 4"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="OTP digit 5"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="OTP digit 6"
+              />
+            </div>
+
+            <!-- =================================================
+                 TIMER
+            ================================================== -->
+
+            <div class="timer-area">
+              <span>Code expires in</span>
+
+              <strong id="timer"> 05:00 </strong>
+            </div>
+
+            <!-- =================================================
+                 RESEND
+            ================================================== -->
+
+            <div class="resend-area">
+              <span id="resendTimer"> Resend code </span>
+
+              <button type="button" id="resendButton" disabled>(00:25)</button>
+            </div>
+          </form>
+
+          <!-- =================================================
+               HELP
+          ================================================== -->
+
+          <div class="help-text">Didn't receive the code?</div>
+
+          <!-- =================================================
+               BACK
+          ================================================== -->
+
+          <a href="/register.html" class="back-link">
+            ← Back to registration
+          </a>
+
+          <!-- =================================================
+               FOOTER
+          ================================================== -->
+
+          <div class="page-footer">© 2026 SecureID. All rights reserved.</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/email-otp.js"></script>
+  </body>
+</html>

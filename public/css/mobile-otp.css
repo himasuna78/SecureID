@@ -1,0 +1,834 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+  min-height: 100vh;
+
+  font-family: Inter, Arial, Helvetica, sans-serif;
+
+  background: #ffffff;
+
+  color: #111827;
+}
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.otp-page {
+  min-height: 100vh;
+
+  background: #ffffff;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.top-header {
+  width: 100%;
+
+  padding: 28px 48px;
+}
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.brand {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #111827;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 700;
+}
+
+/* =====================================================
+   BRAND SHIELD
+===================================================== */
+
+.brand-shield {
+  width: 25px;
+  height: 25px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+
+  background: #294bdc;
+
+  color: #ffffff;
+
+  font-size: 13px;
+}
+
+/* =====================================================
+   OTP SECTION
+===================================================== */
+
+.otp-section {
+  width: 100%;
+
+  min-height: calc(100vh - 80px);
+
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: center;
+
+  padding: 20px 30px 40px;
+}
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.otp-card {
+  width: 100%;
+
+  max-width: 650px;
+
+  text-align: center;
+}
+
+/* =====================================================
+   PROGRESS
+===================================================== */
+
+.progress {
+  width: 100%;
+
+  max-width: 430px;
+
+  margin: 0 auto 52px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+/* =====================================================
+   STEP
+===================================================== */
+
+.step {
+  width: 27px;
+  height: 27px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1px solid #dfe3eb;
+
+  background: #ffffff;
+
+  color: #9ca3af;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+/* =====================================================
+   COMPLETED STEP
+===================================================== */
+
+.step.completed {
+  background: #294bdc;
+
+  border-color: #294bdc;
+
+  color: #ffffff;
+}
+
+/* =====================================================
+   ACTIVE STEP
+===================================================== */
+
+.step.active {
+  background: #294bdc;
+
+  border-color: #294bdc;
+
+  color: #ffffff;
+
+  box-shadow: 0 3px 9px rgba(41, 75, 220, 0.25);
+}
+
+/* =====================================================
+   STEP LINE
+===================================================== */
+
+.step-line {
+  width: 70px;
+
+  height: 1px;
+
+  background: #e1e5ec;
+}
+
+/* =====================================================
+   COMPLETED STEP LINE
+===================================================== */
+
+.step-line.completed {
+  background: #294bdc;
+}
+
+/* =====================================================
+   VERIFICATION ICON
+===================================================== */
+
+.verification-icon {
+  width: 64px;
+  height: 64px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 30px;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* =====================================================
+   PHONE NORMAL STATE
+===================================================== */
+
+.phone-icon {
+  background: #ecfdf5;
+
+  color: #16a34a;
+
+  border: 1px solid #bbf7d0;
+}
+
+/* =====================================================
+   PHONE WRONG OTP STATE
+===================================================== */
+
+.verification-icon.otp-error {
+  background: #fff1f2;
+
+  color: #dc2626;
+
+  border-color: #fecdd3;
+
+  animation: errorShake 0.25s ease;
+}
+
+/* =====================================================
+   ERROR SHAKE
+===================================================== */
+
+@keyframes errorShake {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-3px);
+  }
+
+  50% {
+    transform: translateX(3px);
+  }
+
+  75% {
+    transform: translateX(-2px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.otp-card h1 {
+  margin-bottom: 9px;
+
+  color: #111827;
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.3px;
+}
+
+/* =====================================================
+   SUBTITLE
+===================================================== */
+
+.otp-subtitle {
+  color: #6b7280;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+/* =====================================================
+   MOBILE DISPLAY
+===================================================== */
+
+.mobile-display {
+  margin-top: 3px;
+
+  margin-bottom: 30px;
+
+  color: #111827;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+/* =====================================================
+   ERROR MESSAGE
+===================================================== */
+
+.error-message {
+  display: none;
+
+  width: 100%;
+
+  max-width: 420px;
+
+  margin: 0 auto 17px;
+
+  color: #dc2626;
+
+  font-size: 11px;
+
+  line-height: 1.5;
+
+  font-weight: 600;
+}
+
+.error-message.show {
+  display: block;
+}
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.success-message {
+  display: none;
+
+  width: 100%;
+
+  max-width: 420px;
+
+  margin: 0 auto 17px;
+
+  color: #059669;
+
+  font-size: 11px;
+
+  line-height: 1.5;
+
+  font-weight: 600;
+}
+
+.success-message.show {
+  display: block;
+}
+
+/* =====================================================
+   OTP INPUTS
+===================================================== */
+
+.otp-inputs {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  margin-bottom: 24px;
+}
+
+/* =====================================================
+   OTP INPUT
+===================================================== */
+
+.otp-input {
+  width: 48px;
+  height: 50px;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 6px;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  outline: none;
+
+  text-align: center;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+/* =====================================================
+   OTP FOCUS
+===================================================== */
+
+.otp-input:focus {
+  border-color: #294bdc;
+
+  box-shadow: 0 0 0 3px rgba(41, 75, 220, 0.08);
+}
+
+/* =====================================================
+   WRONG OTP BOXES
+===================================================== */
+
+.otp-inputs.otp-error .otp-input {
+  border-color: #fca5a5;
+
+  background: #fffafa;
+
+  color: #dc2626;
+}
+
+.otp-inputs.otp-error .otp-input:focus {
+  border-color: #dc2626;
+
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+/* =====================================================
+   TIMER
+===================================================== */
+
+.timer-area {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 4px;
+
+  margin-bottom: 22px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+}
+
+/* =====================================================
+   TIMER VALUE
+===================================================== */
+
+.timer-area strong {
+  color: #294bdc;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+/* =====================================================
+   EXPIRED TIMER
+===================================================== */
+
+.timer-area.expired strong {
+  color: #dc2626;
+}
+
+/* =====================================================
+   RESEND
+===================================================== */
+
+.resend-area {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 3px;
+
+  color: #294bdc;
+
+  font-size: 10px;
+}
+
+.resend-area button {
+  border: none;
+
+  background: transparent;
+
+  color: #294bdc;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.resend-area button:disabled {
+  color: #294bdc;
+
+  cursor: not-allowed;
+}
+
+/* =====================================================
+   HELP TEXT
+===================================================== */
+
+.help-text {
+  margin-top: 30px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  font-weight: 500;
+}
+
+.help-text a {
+  color: #294bdc;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.help-text a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================
+   BACK LINK
+===================================================== */
+
+.back-link {
+  display: inline-block;
+
+  margin-top: 18px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #294bdc;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.page-footer {
+  margin-top: 55px;
+
+  color: #9ca3af;
+
+  font-size: 9px;
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+  .top-header {
+    padding: 20px;
+  }
+
+  .brand {
+    font-size: 14px;
+  }
+
+  .otp-section {
+    min-height: calc(100vh - 65px);
+
+    padding: 10px 20px 30px;
+  }
+
+  .otp-card {
+    max-width: 430px;
+  }
+
+  .progress {
+    margin-bottom: 40px;
+  }
+
+  .step {
+    width: 25px;
+    height: 25px;
+  }
+
+  .step-line {
+    width: 40px;
+  }
+
+  .verification-icon {
+    width: 60px;
+    height: 60px;
+
+    font-size: 28px;
+  }
+
+  .otp-card h1 {
+    font-size: 21px;
+  }
+
+  .otp-subtitle {
+    font-size: 11px;
+  }
+
+  .mobile-display {
+    font-size: 11px;
+
+    margin-bottom: 25px;
+  }
+
+  .otp-inputs {
+    gap: 6px;
+  }
+
+  .otp-input {
+    width: 44px;
+    height: 47px;
+
+    font-size: 18px;
+  }
+
+  .page-footer {
+    margin-top: 45px;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+  .top-header {
+    padding: 18px 15px;
+  }
+
+  .otp-section {
+    padding-left: 15px;
+
+    padding-right: 15px;
+  }
+
+  .step-line {
+    width: 28px;
+  }
+
+  .otp-inputs {
+    gap: 4px;
+  }
+
+  .otp-input {
+    width: 40px;
+    height: 45px;
+  }
+}
+
+/* =========================================
+   SECUREID CORNER LOGO
+========================================= */
+
+.corner-logo {
+  position: fixed;
+
+  top: 24px;
+  left: 28px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+
+  z-index: 1000;
+
+  user-select: none;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* =========================================
+   LOGO ICON
+========================================= */
+
+.corner-logo-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eef2ff;
+
+  border: 1px solid #dbe4ff;
+
+  box-shadow: 0 5px 18px rgba(41, 69, 216, 0.1);
+}
+
+/* =========================================
+   SHIELD
+========================================= */
+
+.corner-logo-shield {
+  width: 27px;
+  height: 27px;
+
+  display: block;
+}
+
+/* =========================================
+   SECUREID TEXT
+========================================= */
+
+.corner-logo-text {
+  color: #111827;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.4px;
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.corner-logo:hover {
+  transform: translateY(-1px);
+}
+
+.corner-logo:hover .corner-logo-icon {
+  box-shadow: 0 7px 22px rgba(41, 69, 216, 0.16);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .corner-logo {
+    top: 16px;
+    left: 18px;
+
+    gap: 8px;
+  }
+
+  .corner-logo-icon {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 11px;
+  }
+
+  .corner-logo-shield {
+    width: 24px;
+    height: 24px;
+  }
+
+  .corner-logo-text {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .corner-logo {
+    top: 13px;
+    left: 14px;
+  }
+
+  .corner-logo-icon {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 10px;
+  }
+
+  .corner-logo-shield {
+    width: 22px;
+    height: 22px;
+  }
+
+  .corner-logo-text {
+    font-size: 14px;
+  }
+}

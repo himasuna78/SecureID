@@ -1,0 +1,1320 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+  min-height: 100vh;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================
+   SECUREID CORNER BRAND
+========================================= */
+
+.corner-brand {
+  position: fixed;
+
+  top: 24px;
+  left: 28px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  z-index: 100;
+}
+
+/* =========================================
+   CORNER BRAND ICON
+========================================= */
+
+.corner-brand-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eef2ff;
+
+  border: 1px solid #dbe4ff;
+
+  box-shadow: 0 6px 20px rgba(41, 69, 216, 0.08);
+}
+
+/* =========================================
+   CORNER SHIELD
+========================================= */
+
+.corner-shield {
+  width: 28px;
+  height: 28px;
+
+  display: block;
+}
+
+/* =========================================
+   BRAND NAME
+========================================= */
+
+.corner-brand-name {
+  color: #111827;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.3px;
+}
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.mfa-page {
+  width: 100%;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 90px 25px 40px;
+}
+
+/* =========================================
+   MFA SECTION
+========================================= */
+
+.mfa-section {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+/* =========================================
+   MFA CARD
+========================================= */
+
+.mfa-card {
+  width: 100%;
+
+  max-width: 440px;
+
+  text-align: center;
+}
+
+/* =========================================
+   MFA SECURITY ICON
+========================================= */
+
+.security-icon {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+
+  border: 1px solid #dbe4ff;
+
+  color: #2945d8;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* =========================================
+   MFA SVG
+========================================= */
+
+.mfa-svg {
+  width: 30px;
+  height: 30px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 1.8;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+/* =========================================
+   MFA ERROR ICON
+========================================= */
+
+.security-icon.mfa-error {
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+
+  color: #dc2626;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.mfa-card h1 {
+  color: #111827;
+
+  font-size: 25px;
+
+  line-height: 1.25;
+
+  font-weight: 700;
+
+  letter-spacing: -0.4px;
+
+  margin-bottom: 9px;
+}
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.mfa-subtitle {
+  max-width: 360px;
+
+  margin: 0 auto 22px;
+
+  color: #6b7280;
+
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+/* =========================================
+   COMMON MESSAGE
+========================================= */
+
+.message {
+  display: none;
+
+  width: 100%;
+
+  max-width: 390px;
+
+  margin: 0 auto 14px;
+
+  padding: 10px 12px;
+
+  border-radius: 7px;
+
+  font-size: 10px;
+
+  line-height: 1.5;
+
+  font-weight: 600;
+
+  text-align: left;
+}
+
+.message.show {
+  display: block;
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.error-message {
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  color: #dc2626;
+}
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.success-message {
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+
+  color: #059669;
+
+  text-align: center;
+}
+
+/* =========================================
+   MFA INFORMATION
+========================================= */
+
+.mfa-info {
+  width: 100%;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 11px;
+
+  padding: 13px 14px;
+
+  margin-bottom: 14px;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+
+  background: #fafbff;
+
+  text-align: left;
+}
+
+/* =========================================
+   INFO ICON
+========================================= */
+
+.info-icon {
+  width: 28px;
+  height: 28px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+
+  color: #2945d8;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+/* =========================================
+   INFO CONTENT
+========================================= */
+
+.info-content {
+  min-width: 0;
+}
+
+.info-content h2 {
+  margin: 1px 0 4px;
+
+  color: #111827;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+.info-content p {
+  color: #6b7280;
+
+  font-size: 9px;
+
+  line-height: 1.55;
+}
+
+/* =========================================
+   AUTHENTICATOR SETUP CARD
+========================================= */
+
+.setup-card {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 11px 13px;
+
+  margin-bottom: 18px;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  text-align: left;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.setup-card:hover {
+  border-color: #cfd6e3;
+
+  box-shadow: 0 5px 18px rgba(17, 24, 39, 0.04);
+}
+
+/* =========================================
+   SETUP ICON
+========================================= */
+
+.setup-icon {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 12px;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+
+  color: #2945d8;
+}
+
+.setup-icon svg {
+  width: 21px;
+  height: 21px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 1.8;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+/* =========================================
+   SETUP CONTENT
+========================================= */
+
+.setup-content {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.setup-content strong {
+  color: #111827;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.setup-content span {
+  color: #6b7280;
+
+  font-size: 9px;
+
+  line-height: 1.45;
+}
+
+/* =========================================
+   QR SECTION
+========================================= */
+
+.qr-section {
+  width: 100%;
+
+  margin-bottom: 20px;
+
+  text-align: center;
+}
+
+/* =========================================
+   QR TITLE
+========================================= */
+
+.qr-title {
+  color: #6b7280;
+
+  font-size: 10px;
+
+  line-height: 1.5;
+
+  margin-bottom: 11px;
+}
+
+/* =========================================
+   QR CODE
+========================================= */
+
+.qr-code {
+  width: 150px;
+  height: 150px;
+
+  margin: 0 auto 14px;
+
+  padding: 8px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  box-shadow: 0 5px 20px rgba(17, 24, 39, 0.04);
+
+  overflow: hidden;
+}
+
+/* =========================================
+   QR IMAGE
+========================================= */
+
+.qr-code img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: contain;
+}
+
+/* =========================================
+   QR PLACEHOLDER
+========================================= */
+
+.qr-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  color: #9ca3af;
+
+  font-size: 9px;
+
+  line-height: 1.4;
+}
+
+/* =========================================
+   QR LOADER
+========================================= */
+
+.qr-loader {
+  width: 18px;
+  height: 18px;
+
+  border: 2px solid #e5e7eb;
+
+  border-top-color: #2945d8;
+
+  border-radius: 50%;
+
+  animation: qrSpin 0.7s linear infinite;
+}
+
+@keyframes qrSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   MANUAL KEY TITLE
+========================================= */
+
+.manual-title {
+  color: #6b7280;
+
+  font-size: 9px;
+
+  line-height: 1.5;
+
+  margin-bottom: 7px;
+}
+
+/* =========================================
+   KEY ROW
+========================================= */
+
+.key-row {
+  width: 100%;
+
+  display: flex;
+
+  align-items: stretch;
+
+  justify-content: center;
+
+  gap: 6px;
+}
+
+/* =========================================
+   SECRET KEY
+========================================= */
+
+.secret-key {
+  flex: 1;
+
+  min-width: 0;
+
+  min-height: 34px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 7px 9px;
+
+  border: 1px dashed #cbd5e1;
+
+  border-radius: 6px;
+
+  background: #f8fafc;
+
+  color: #374151;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+
+  word-break: break-all;
+
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   COPY BUTTON
+========================================= */
+
+.copy-button {
+  flex-shrink: 0;
+
+  min-width: 58px;
+
+  height: 34px;
+
+  padding: 0 10px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #eef2ff;
+
+  color: #2945d8;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.15s ease;
+}
+
+.copy-button:hover {
+  background: #e0e7ff;
+}
+
+.copy-button:active {
+  transform: scale(0.97);
+}
+
+.copy-button:disabled {
+  opacity: 0.5;
+
+  cursor: not-allowed;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+#mfaForm {
+  width: 100%;
+}
+
+/* =========================================
+   CODE LABEL
+========================================= */
+
+.code-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #374151;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  text-align: left;
+}
+
+/* =========================================
+   INPUT CONTAINER
+========================================= */
+
+.input-container {
+  position: relative;
+
+  width: 100%;
+}
+
+/* =========================================
+   MFA INPUT
+========================================= */
+
+.mfa-input {
+  width: 100%;
+
+  height: 46px;
+
+  padding: 0 14px;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 7px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  text-align: center;
+
+  letter-spacing: 6px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.mfa-input::placeholder {
+  color: #c0c5cf;
+
+  letter-spacing: 5px;
+}
+
+.mfa-input:hover {
+  border-color: #cbd1dc;
+}
+
+.mfa-input:focus {
+  border-color: #2945d8;
+
+  box-shadow: 0 0 0 3px rgba(41, 69, 216, 0.08);
+}
+
+/* =========================================
+   INPUT ERROR
+========================================= */
+
+.mfa-input.input-error {
+  border-color: #dc2626;
+
+  background: #fffafa;
+
+  color: #dc2626;
+
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.06);
+}
+
+/* =========================================
+   CODE ERROR
+========================================= */
+
+.code-error {
+  display: none;
+
+  margin-top: 6px;
+
+  color: #dc2626;
+
+  font-size: 9px;
+
+  line-height: 1.4;
+
+  text-align: left;
+}
+
+.code-error.show {
+  display: block;
+}
+
+/* =========================================
+   ENABLE BUTTON
+========================================= */
+
+.enable-button {
+  width: 100%;
+
+  height: 46px;
+
+  margin-top: 13px;
+
+  border: none;
+
+  border-radius: 7px;
+
+  background: linear-gradient(90deg, #2945d8, #2540c9);
+
+  color: #ffffff;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.enable-button:hover {
+  box-shadow: 0 8px 20px rgba(41, 69, 216, 0.22);
+}
+
+.enable-button:active {
+  transform: scale(0.99);
+}
+
+.enable-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+/* =========================================
+   LOADER
+========================================= */
+
+.loader {
+  display: none;
+
+  width: 14px;
+  height: 14px;
+
+  margin-left: 6px;
+
+  border: 2px solid rgba(255, 255, 255, 0.4);
+
+  border-top-color: #ffffff;
+
+  border-radius: 50%;
+
+  animation: spin 0.7s linear infinite;
+
+  vertical-align: middle;
+}
+
+.enable-button.loading .loader {
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   SKIP BUTTON
+========================================= */
+
+.skip-button {
+  margin-top: 18px;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.skip-button:hover {
+  color: #2945d8;
+
+  text-decoration: underline;
+}
+
+/* =========================================
+   BACK LINK
+========================================= */
+
+.back-link {
+  display: inline-block;
+
+  margin-top: 18px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #2945d8;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 700px) {
+  .mfa-page {
+    padding: 90px 20px 35px;
+  }
+
+  .mfa-card {
+    max-width: 410px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .corner-brand {
+    top: 18px;
+
+    left: 18px;
+
+    gap: 8px;
+  }
+
+  .corner-brand-icon {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 11px;
+  }
+
+  .corner-shield {
+    width: 24px;
+    height: 24px;
+  }
+
+  .corner-brand-name {
+    font-size: 15px;
+  }
+
+  .mfa-page {
+    min-height: 100vh;
+
+    padding: 82px 18px 30px;
+  }
+
+  .mfa-card {
+    max-width: 400px;
+  }
+
+  .security-icon {
+    width: 54px;
+    height: 54px;
+
+    margin-bottom: 16px;
+  }
+
+  .mfa-card h1 {
+    font-size: 21px;
+  }
+
+  .mfa-subtitle {
+    font-size: 11px;
+
+    margin-bottom: 20px;
+  }
+
+  .mfa-info {
+    padding: 11px 12px;
+  }
+
+  .setup-card {
+    padding: 10px 11px;
+  }
+
+  .setup-content strong {
+    font-size: 11px;
+  }
+
+  .setup-content span {
+    font-size: 8.5px;
+  }
+
+  .qr-code {
+    width: 140px;
+    height: 140px;
+  }
+
+  .secret-key {
+    font-size: 9px;
+  }
+
+  .mfa-input {
+    height: 46px;
+
+    font-size: 16px;
+  }
+
+  .enable-button {
+    height: 46px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .corner-brand {
+    top: 15px;
+
+    left: 15px;
+  }
+
+  .corner-brand-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .corner-shield {
+    width: 22px;
+    height: 22px;
+  }
+
+  .corner-brand-name {
+    font-size: 14px;
+  }
+
+  .mfa-page {
+    padding: 78px 15px 25px;
+  }
+
+  .security-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .mfa-card h1 {
+    font-size: 20px;
+  }
+
+  .mfa-info {
+    padding: 10px;
+  }
+
+  .info-icon {
+    width: 26px;
+    height: 26px;
+
+    font-size: 12px;
+  }
+
+  .info-content h2 {
+    font-size: 10px;
+  }
+
+  .info-content p {
+    font-size: 8.5px;
+  }
+
+  .setup-icon {
+    width: 36px;
+    height: 36px;
+
+    margin-right: 9px;
+  }
+
+  .setup-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .setup-content strong {
+    font-size: 10px;
+  }
+
+  .setup-content span {
+    font-size: 8px;
+  }
+
+  .qr-code {
+    width: 125px;
+    height: 125px;
+  }
+
+  .secret-key {
+    font-size: 8px;
+
+    letter-spacing: 0.3px;
+  }
+
+  .copy-button {
+    min-width: 52px;
+
+    font-size: 8px;
+  }
+
+  .mfa-input {
+    height: 45px;
+
+    font-size: 15px;
+
+    letter-spacing: 5px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #2945d8;
+
+  outline-offset: 2px;
+}
+
+/* =========================================
+   SECUREID CORNER LOGO
+========================================= */
+
+.corner-logo {
+  position: fixed;
+
+  top: 24px;
+  left: 28px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+
+  z-index: 1000;
+
+  user-select: none;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* =========================================
+   LOGO ICON
+========================================= */
+
+.corner-logo-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eef2ff;
+
+  border: 1px solid #dbe4ff;
+
+  box-shadow: 0 5px 18px rgba(41, 69, 216, 0.1);
+}
+
+/* =========================================
+   SHIELD
+========================================= */
+
+.corner-logo-shield {
+  width: 27px;
+  height: 27px;
+
+  display: block;
+}
+
+/* =========================================
+   SECUREID TEXT
+========================================= */
+
+.corner-logo-text {
+  color: #111827;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.4px;
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.corner-logo:hover {
+  transform: translateY(-1px);
+}
+
+.corner-logo:hover .corner-logo-icon {
+  box-shadow: 0 7px 22px rgba(41, 69, 216, 0.16);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .corner-logo {
+    top: 16px;
+    left: 18px;
+
+    gap: 8px;
+  }
+
+  .corner-logo-icon {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 11px;
+  }
+
+  .corner-logo-shield {
+    width: 24px;
+    height: 24px;
+  }
+
+  .corner-logo-text {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .corner-logo {
+    top: 13px;
+    left: 14px;
+  }
+
+  .corner-logo-icon {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 10px;
+  }
+
+  .corner-logo-shield {
+    width: 22px;
+    height: 22px;
+  }
+
+  .corner-logo-text {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MFA REQUIRED NOTICE
+========================================= */
+
+.setup-required-note {
+  margin-top: 18px;
+  color: #6b7280;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+}

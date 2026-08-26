@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Login | SecureID</title>
+
+    <link rel="stylesheet" href="/css/login.css" />
+  </head>
+
+  <body>
+    <main class="login-page">
+      <!-- =========================================
+         LEFT BRAND PANEL
+    ========================================== -->
+
+      <section class="brand-panel">
+        <div class="brand-content">
+          <!-- DESKTOP SHIELD -->
+
+          <div class="brand-icon" id="brandIcon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <!-- Shield -->
+
+              <path
+                class="shield"
+                d="M12 2L4 5v6c0 5.25 3.4 9.96 8 11 4.6-1.04 8-5.75 8-11V5l-8-3z"
+              ></path>
+
+              <!-- Check -->
+
+              <path class="check" d="M9.5 12l1.7 1.7 3.6-3.8"></path>
+            </svg>
+          </div>
+
+          <h1>SecureID</h1>
+
+          <p>
+            Secure access<br />
+            to your account.
+          </p>
+        </div>
+
+        <div class="brand-footer">© 2026 SecureID. All rights reserved.</div>
+      </section>
+
+      <!-- =========================================
+         LOGIN SECTION
+    ========================================== -->
+
+      <section class="login-section">
+        <div class="login-card">
+          <!-- =====================================
+             MOBILE SHIELD
+        ====================================== -->
+
+          <div class="mobile-logo" id="mobileLogo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <!-- Shield -->
+
+              <path
+                class="shield"
+                d="M12 2L4 5v6c0 5.25 3.4 9.96 8 11 4.6-1.04 8-5.75 8-11V5l-8-3z"
+              ></path>
+
+              <!-- Check -->
+
+              <path class="check" d="M9.5 12l1.7 1.7 3.6-3.8"></path>
+            </svg>
+          </div>
+
+          <!-- =====================================
+             HEADING
+        ====================================== -->
+
+          <h2>Welcome back!</h2>
+
+          <p class="login-subtitle">Login to your account</p>
+
+          <!-- =====================================
+             LOGIN FORM
+        ====================================== -->
+
+          <form id="loginForm">
+            <!-- ===================================
+               EMAIL
+          ==================================== -->
+
+            <div class="form-group">
+              <label for="email"> Email or Username </label>
+
+              <div class="input-wrapper" id="emailWrapper">
+                <!-- Email icon -->
+
+                <span class="input-icon" aria-hidden="true"> ♙ </span>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email or Username"
+                  autocomplete="username"
+                  required
+                />
+
+                <!-- Error icon -->
+
+                <span
+                  class="field-error-icon"
+                  id="emailErrorIcon"
+                  aria-hidden="true"
+                >
+                  !
+                </span>
+              </div>
+            </div>
+
+            <!-- ===================================
+               PASSWORD
+          ==================================== -->
+
+            <div class="form-group">
+              <label for="password"> Password </label>
+
+              <div class="input-wrapper" id="passwordWrapper">
+                <!-- Password icon -->
+
+                <span class="input-icon" aria-hidden="true"> ▤ </span>
+
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Password"
+                  autocomplete="current-password"
+                  required
+                />
+
+                <!-- Error icon -->
+
+                <span
+                  class="field-error-icon password-error-icon"
+                  id="passwordErrorIcon"
+                  aria-hidden="true"
+                >
+                  !
+                </span>
+
+                <!-- Password show/hide -->
+
+                <button
+                  type="button"
+                  id="togglePassword"
+                  class="password-toggle"
+                  aria-label="Show password"
+                >
+                  ◉
+                </button>
+              </div>
+
+              <!-- =================================
+                 ERROR MESSAGE
+            ================================== -->
+
+              <div id="errorMessage" class="error-message" role="alert"></div>
+            </div>
+
+            <!-- =====================================
+               REMEMBER / FORGOT
+          ====================================== -->
+
+            <div class="login-options">
+              <label class="remember">
+                <input type="checkbox" id="rememberMe" />
+
+                <span> Remember me </span>
+              </label>
+
+              <a href="#" id="forgotPassword"> Forgot password? </a>
+            </div>
+
+            <!-- =====================================
+               LOGIN BUTTON
+          ====================================== -->
+
+            <button type="submit" id="loginButton" class="login-button">
+              <span id="loginButtonText"> Login </span>
+
+              <span id="loginLoader" class="loader" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <!-- =========================================
+             DIVIDER
+        ========================================== -->
+
+          <div class="divider">
+            <span></span>
+
+            <p>or</p>
+
+            <span></span>
+          </div>
+
+          <!-- =========================================
+             GOOGLE LOGIN
+        ========================================== -->
+
+          <button type="button" id="googleButton" class="google-button">
+            <span class="google-icon"> G </span>
+
+            <span> Continue with Google </span>
+          </button>
+
+          <!-- =========================================
+             REGISTER
+        ========================================== -->
+
+          <p class="register-text">
+            New here?
+
+            <a href="/register.html"> Create an account </a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/login.js"></script>
+  </body>
+</html>

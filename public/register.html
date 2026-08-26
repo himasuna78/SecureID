@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Create Account | SecureID</title>
+
+    <link rel="stylesheet" href="/css/register.css" />
+  </head>
+
+  <body>
+    <!-- =================================================
+         REGISTER PAGE
+    ================================================== -->
+
+    <main class="register-page">
+      <!-- =================================================
+           TOP HEADER
+      ================================================== -->
+
+      <header class="top-header">
+        <!-- SecureID Corner Logo -->
+        <a href="/register.html" class="corner-logo" aria-label="SecureID Home">
+          <span class="corner-logo-icon">
+            <svg
+              class="corner-logo-shield"
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <!-- Shield -->
+              <path
+                d="
+          M32 5
+          L51 12
+          V28
+          C51 41 43 52 32 58
+          C21 52 13 41 13 28
+          V12
+          Z
+        "
+                fill="#2945d8"
+              />
+
+              <!-- Check -->
+              <path
+                d="
+          M22 31
+          L28 37
+          L43 21
+        "
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+
+          <span class="corner-logo-text">SecureID</span>
+        </a>
+      </header>
+
+      <!-- =================================================
+           MAIN REGISTER SECTION
+      ================================================== -->
+
+      <section class="register-section">
+        <div class="register-card">
+          <!-- =================================================
+               PROGRESS STEPS
+          ================================================== -->
+
+          <div class="progress">
+            <!-- STEP 1 -->
+
+            <div class="step active">
+              <span>1</span>
+            </div>
+
+            <div class="step-line active-line"></div>
+
+            <!-- STEP 2 -->
+
+            <div class="step">
+              <span>2</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <!-- STEP 4 -->
+
+            <div class="step">
+              <span>4</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <!-- STEP 5 -->
+
+            <div class="step">
+              <span>5</span>
+            </div>
+          </div>
+
+          <!-- =================================================
+               HEADING
+          ================================================== -->
+
+          <div class="heading">
+            <h1>Create your account</h1>
+
+            <p>Let's get you started</p>
+          </div>
+
+          <!-- =================================================
+               ERROR MESSAGE
+          ================================================== -->
+
+          <div id="errorMessage" class="error-message"></div>
+
+          <!-- =================================================
+               SUCCESS MESSAGE
+          ================================================== -->
+
+          <div id="successMessage" class="success-message"></div>
+
+          <!-- =================================================
+               REGISTER FORM
+          ================================================== -->
+
+          <form id="registerForm">
+            <!-- =================================================
+                 TWO COLUMN FORM
+            ================================================== -->
+
+            <div class="registration-layout">
+              <!-- =================================================
+                   LEFT COLUMN
+              ================================================== -->
+
+              <div class="form-column">
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+                  <label for="fullName"> Full Name </label>
+
+                  <div class="input-wrapper">
+                    <input
+                      type="text"
+                      id="fullName"
+                      name="fullName"
+                      placeholder="Priya Sharma"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+                  <label for="email"> Email </label>
+
+                  <div class="input-wrapper">
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="priya.sharma@email.com"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- MOBILE NUMBER -->
+
+                <div class="form-group">
+                  <label for="phone"> Mobile Number </label>
+
+                  <div class="phone-wrapper">
+                    <div class="country-code">
+                      <span> +91 </span>
+
+                      <span class="country-arrow"> ▾ </span>
+                    </div>
+
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="98765 43210"
+                      autocomplete="tel"
+                      maxlength="10"
+                      inputmode="numeric"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+                  <label for="password"> Password </label>
+
+                  <div class="password-wrapper">
+                    <input
+                      type="password"
+                      id="password"
+                      name="password"
+                      placeholder="••••••••••"
+                      autocomplete="new-password"
+                      required
+                    />
+
+                    <button
+                      type="button"
+                      id="togglePassword"
+                      class="password-toggle"
+                      aria-label="Show password"
+                    >
+                      ◉
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- =================================================
+                   RIGHT COLUMN
+              ================================================== -->
+
+              <div class="requirements-column">
+                <!-- =================================================
+                     PASSWORD REQUIREMENTS
+                ================================================== -->
+
+                <div class="password-requirements">
+                  <p class="requirements-title">Password must contain:</p>
+
+                  <!-- LENGTH -->
+
+                  <div id="reqLength" class="requirement">
+                    <span class="requirement-icon"> ✓ </span>
+
+                    <span> At least 8 characters </span>
+                  </div>
+
+                  <!-- UPPERCASE -->
+
+                  <div id="reqUppercase" class="requirement">
+                    <span class="requirement-icon"> ✓ </span>
+
+                    <span> 1 uppercase letter </span>
+                  </div>
+
+                  <!-- NUMBER -->
+
+                  <div id="reqNumber" class="requirement">
+                    <span class="requirement-icon"> ✓ </span>
+
+                    <span> 1 number </span>
+                  </div>
+
+                  <!-- SPECIAL -->
+
+                  <div id="reqSpecial" class="requirement">
+                    <span class="requirement-icon"> ✓ </span>
+
+                    <span> 1 special character </span>
+                  </div>
+                </div>
+
+                <!-- =================================================
+                     TERMS & CONDITIONS
+                ================================================== -->
+
+                <label class="terms">
+                  <input type="checkbox" id="terms" required />
+
+                  <span class="terms-text">
+                    I agree to the
+
+                    <a href="#" id="termsLink"> Terms & Conditions </a>
+
+                    and
+
+                    <a href="#" id="privacyLink"> Privacy Policy </a>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- =================================================
+                 REGISTER BUTTON
+            ================================================== -->
+
+            <button type="submit" id="registerButton" class="register-button">
+              <span id="registerButtonText"> Create Account </span>
+
+              <span id="registerLoader" class="loader"></span>
+            </button>
+          </form>
+
+          <!-- =================================================
+               LOGIN
+          ================================================== -->
+
+          <p class="login-text">
+            Already have an account?
+
+            <a href="/login.html"> Login </a>
+          </p>
+
+          <!-- =================================================
+               FOOTER
+          ================================================== -->
+
+          <div class="page-footer">© 2026 SecureID. All rights reserved.</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="/js/register.js"></script>
+  </body>
+</html>

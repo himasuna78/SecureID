@@ -1,0 +1,919 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+  min-height: 100vh;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #f8faff;
+
+  color: #111827;
+
+  overflow-x: hidden;
+}
+
+/* =========================================
+   PAGE
+========================================= */
+
+.choose-page {
+  min-height: 100vh;
+
+  display: flex;
+}
+
+/* =========================================
+   LEFT BRAND PANEL
+   DESKTOP / WEB
+========================================= */
+
+.brand-panel {
+  width: 40%;
+
+  min-height: 100vh;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: linear-gradient(145deg, #3974ed 0%, #2949d9 55%, #303dd0 100%);
+
+  color: white;
+
+  overflow: hidden;
+}
+
+/* =========================================
+   DECORATIVE CIRCLE - BOTTOM
+========================================= */
+
+.brand-panel::before {
+  content: "";
+
+  position: absolute;
+
+  width: 430px;
+  height: 430px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.055);
+
+  right: -210px;
+  bottom: -170px;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   DECORATIVE CIRCLE - TOP
+========================================= */
+
+.brand-panel::after {
+  content: "";
+
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  left: -130px;
+  top: -100px;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   BRAND CONTENT
+========================================= */
+
+.brand-content {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+
+  padding: 30px;
+
+  text-align: center;
+}
+
+/* =========================================
+   LEFT PANEL BRAND ICON
+========================================= */
+
+.brand-icon {
+  width: 72px;
+  height: 72px;
+
+  margin: 0 auto 22px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.14);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* =========================================
+   LEFT PANEL SVG
+========================================= */
+
+.brand-icon svg {
+  width: 38px;
+  height: 38px;
+
+  display: block;
+}
+
+/* =========================================
+   LEFT PANEL SHIELD
+========================================= */
+
+.brand-icon .shield {
+  fill: rgba(255, 255, 255, 0.96);
+}
+
+/* =========================================
+   LEFT PANEL CHECK
+========================================= */
+
+.brand-icon .check {
+  fill: none;
+
+  stroke: #2945d8;
+
+  stroke-width: 2;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+/* =========================================
+   BRAND TITLE
+========================================= */
+
+.brand-content h1 {
+  font-size: 32px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.6px;
+
+  margin-bottom: 12px;
+}
+
+/* =========================================
+   BRAND DESCRIPTION
+========================================= */
+
+.brand-content p {
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* =========================================
+   BRAND FOOTER
+========================================= */
+
+.brand-footer {
+  position: absolute;
+
+  left: 0;
+
+  bottom: 24px;
+
+  width: 100%;
+
+  text-align: center;
+
+  z-index: 3;
+
+  font-size: 10px;
+
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* =========================================
+   RIGHT SECTION
+========================================= */
+
+.choose-section {
+  width: 60%;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 40px;
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.choose-card {
+  width: 100%;
+
+  max-width: 390px;
+
+  text-align: center;
+}
+
+/* =========================================
+   MOBILE LOGO
+   HIDDEN ON DESKTOP
+========================================= */
+
+.mobile-logo {
+  display: none;
+}
+
+/* =========================================
+   DESKTOP SECURITY ICON
+========================================= */
+
+.security-icon {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: #eef2ff;
+
+  border: 1px solid #e0e7ff;
+
+  box-shadow: 0 8px 25px rgba(41, 69, 216, 0.08);
+}
+
+/* =========================================
+   SECURITY ICON SVG
+========================================= */
+
+.security-icon svg {
+  width: 32px;
+  height: 32px;
+
+  display: block;
+}
+
+/* =========================================
+   SECURITY SHIELD
+========================================= */
+
+.security-icon .security-shield {
+  fill: #2945d8;
+}
+
+/* =========================================
+   SECURITY CHECK
+========================================= */
+
+.security-icon .security-check {
+  fill: none;
+
+  stroke: white;
+
+  stroke-width: 2;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.choose-card h2 {
+  text-align: center;
+
+  font-size: 27px;
+
+  font-weight: 700;
+
+  color: #111827;
+
+  margin-bottom: 8px;
+
+  letter-spacing: -0.4px;
+}
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.choose-subtitle {
+  text-align: center;
+
+  color: #6b7280;
+
+  font-size: 12px;
+
+  margin-bottom: 27px;
+}
+
+/* =========================================
+   ERROR
+========================================= */
+
+.error-message {
+  display: none;
+
+  width: 100%;
+
+  margin-bottom: 16px;
+
+  padding: 10px 12px;
+
+  border-radius: 7px;
+
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  color: #dc2626;
+
+  font-size: 10px;
+
+  line-height: 1.45;
+
+  text-align: left;
+}
+
+.error-message.show {
+  display: block;
+}
+
+/* =========================================
+   METHOD CARD
+========================================= */
+
+.method-card {
+  width: 100%;
+
+  min-height: 66px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 10px 13px;
+
+  margin-bottom: 10px;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    transform 0.15s ease;
+}
+
+/* =========================================
+   METHOD CARD HOVER
+========================================= */
+
+.method-card:hover {
+  border-color: #aebaf1;
+
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   HIDE RADIO
+========================================= */
+
+.method-card input {
+  display: none;
+}
+
+/* =========================================
+   SELECTED METHOD
+========================================= */
+
+.method-card:has(input:checked) {
+  border-color: #2945d8;
+
+  box-shadow: 0 0 0 1px #2945d8;
+
+  background: #fafbff;
+}
+
+/* =========================================
+   METHOD ICON
+========================================= */
+
+.method-icon {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  margin-right: 12px;
+
+  font-size: 17px;
+}
+
+/* =========================================
+   EMAIL ICON
+========================================= */
+
+.email-icon {
+  background: #eef2ff;
+}
+
+/* =========================================
+   SMS ICON
+========================================= */
+
+.sms-icon {
+  background: #ecfdf5;
+}
+
+/* =========================================
+   AUTHENTICATOR ICON
+========================================= */
+
+.auth-icon {
+  background: #f3f4f6;
+}
+
+/* =========================================
+   METHOD CONTENT
+========================================= */
+
+.method-content {
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+/* =========================================
+   METHOD TITLE
+========================================= */
+
+.method-content strong {
+  color: #111827;
+
+  font-size: 12px;
+}
+
+/* =========================================
+   METHOD DESCRIPTION
+========================================= */
+
+.method-content span {
+  color: #6b7280;
+
+  font-size: 10px;
+}
+
+/* =========================================
+   RADIO
+========================================= */
+
+.radio {
+  width: 16px;
+  height: 16px;
+
+  flex-shrink: 0;
+
+  border: 1.5px solid #9ca3af;
+
+  border-radius: 50%;
+
+  position: relative;
+}
+
+/* =========================================
+   SELECTED RADIO
+========================================= */
+
+.method-card:has(input:checked) .radio {
+  border-color: #2945d8;
+}
+
+/* =========================================
+   RADIO DOT
+========================================= */
+
+.method-card:has(input:checked) .radio::after {
+  content: "";
+
+  position: absolute;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #2945d8;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+}
+
+/* =========================================
+   CONTINUE BUTTON
+========================================= */
+
+.continue-button {
+  width: 100%;
+
+  height: 45px;
+
+  margin-top: 8px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: linear-gradient(90deg, #2945d8, #2540c9);
+
+  color: white;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* =========================================
+   CONTINUE HOVER
+========================================= */
+
+.continue-button:hover {
+  box-shadow: 0 8px 20px rgba(41, 69, 216, 0.22);
+}
+
+/* =========================================
+   CONTINUE ACTIVE
+========================================= */
+
+.continue-button:active {
+  transform: scale(0.99);
+}
+
+/* =========================================
+   CONTINUE DISABLED
+========================================= */
+
+.continue-button:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+/* =========================================
+   LOADER
+========================================= */
+
+.loader {
+  display: none;
+
+  width: 13px;
+  height: 13px;
+
+  margin-left: 6px;
+
+  border: 2px solid rgba(255, 255, 255, 0.4);
+
+  border-top-color: white;
+
+  border-radius: 50%;
+
+  animation: spin 0.7s linear infinite;
+
+  vertical-align: middle;
+}
+
+/* =========================================
+   SHOW LOADER
+========================================= */
+
+.continue-button.loading .loader {
+  display: inline-block;
+}
+
+/* =========================================
+   LOADER ANIMATION
+========================================= */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   BACK LINK
+========================================= */
+
+.back-link {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #2945d8;
+
+  text-decoration: underline;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .brand-panel {
+    width: 36%;
+  }
+
+  .choose-section {
+    width: 64%;
+
+    padding: 30px;
+  }
+
+  .brand-content h1 {
+    font-size: 27px;
+  }
+
+  .brand-content p {
+    font-size: 13px;
+  }
+
+  .brand-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .brand-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  body {
+    background: #ffffff;
+  }
+
+  .choose-page {
+    display: block;
+
+    min-height: 100vh;
+  }
+
+  /* =====================================
+     HIDE DESKTOP LEFT PANEL
+  ====================================== */
+
+  .brand-panel {
+    display: none;
+  }
+
+  /* =====================================
+     FULL WIDTH CONTENT
+  ====================================== */
+
+  .choose-section {
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 30px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+  }
+
+  .choose-card {
+    max-width: 400px;
+  }
+
+  /* =====================================
+     MOBILE SHIELD
+  ====================================== */
+
+  .mobile-logo {
+    width: 62px;
+    height: 62px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eef2ff;
+
+    border: 1px solid #e0e7ff;
+
+    box-shadow: 0 8px 25px rgba(41, 69, 216, 0.08);
+  }
+
+  .mobile-logo svg {
+    width: 31px;
+    height: 31px;
+
+    display: block;
+  }
+
+  .mobile-logo .mobile-shield {
+    fill: #2945d8;
+  }
+
+  .mobile-logo .mobile-check {
+    fill: none;
+
+    stroke: white;
+
+    stroke-width: 2;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+  }
+
+  /* =====================================
+     HIDE DESKTOP SECURITY ICON
+  ====================================== */
+
+  .security-icon {
+    display: none;
+  }
+
+  /* =====================================
+     HEADING
+  ====================================== */
+
+  .choose-card h2 {
+    font-size: 24px;
+  }
+
+  .choose-subtitle {
+    font-size: 12px;
+
+    margin-bottom: 25px;
+  }
+
+  /* =====================================
+     METHOD CARD
+  ====================================== */
+
+  .method-card {
+    min-height: 64px;
+
+    padding: 10px 12px;
+  }
+
+  .method-content strong {
+    font-size: 12px;
+  }
+
+  .method-content span {
+    font-size: 9px;
+  }
+
+  .continue-button {
+    height: 46px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .choose-section {
+    padding: 25px 16px;
+  }
+
+  .choose-card h2 {
+    font-size: 22px;
+  }
+
+  .method-card {
+    min-height: 61px;
+  }
+
+  .method-icon {
+    width: 36px;
+    height: 36px;
+
+    margin-right: 10px;
+  }
+
+  .method-content strong {
+    font-size: 11px;
+  }
+
+  .method-content span {
+    font-size: 9px;
+  }
+
+  .continue-button {
+    height: 44px;
+  }
+}

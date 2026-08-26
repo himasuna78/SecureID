@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Authenticator Verification | SecureID</title>
+
+    <link rel="stylesheet" href="/css/login-authenticator-otp.css" />
+  </head>
+
+  <body>
+    <main class="otp-page">
+      <!-- =========================================
+           LEFT BRAND PANEL
+      ========================================== -->
+
+      <section class="brand-panel">
+        <div class="brand-content">
+          <!-- SECUREID BRAND ICON -->
+
+          <div class="brand-icon" aria-hidden="true">
+            <svg
+              class="brand-shield"
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Shield -->
+
+              <path
+                d="
+                  M32 5
+                  L51 12
+                  V28
+                  C51 41 43 52 32 58
+                  C21 52 13 41 13 28
+                  V12
+                  Z
+                "
+                fill="#ffffff"
+              />
+
+              <!-- Check -->
+
+              <path
+                d="
+                  M22 31
+                  L28 37
+                  L43 21
+                "
+                fill="none"
+                stroke="#2945d8"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <h1>SecureID</h1>
+
+          <p>
+            Secure access<br />
+            to your account.
+          </p>
+        </div>
+
+        <div class="brand-footer">© 2026 SecureID. All rights reserved.</div>
+      </section>
+
+      <!-- =========================================
+           RIGHT AUTHENTICATOR SECTION
+      ========================================== -->
+
+      <section class="otp-section">
+        <div class="otp-card">
+          <!-- =====================================
+               MOBILE AUTHENTICATOR ICON
+
+               IMPORTANT:
+               This is NOT the left panel icon.
+               It is the authenticator icon.
+          ====================================== -->
+
+          <div id="securityIcon" class="security-icon" aria-hidden="true">
+            <svg
+              class="authenticator-svg"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Lock body -->
+
+              <rect x="5" y="10" width="14" height="11" rx="2" />
+
+              <!-- Lock top -->
+
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+
+              <!-- Keyhole -->
+
+              <circle cx="12" cy="15" r="1.3" />
+
+              <path d="M12 16.3V18" />
+            </svg>
+          </div>
+
+          <!-- HEADING -->
+
+          <h2>Authenticator Verification</h2>
+
+          <p class="otp-subtitle">
+            Enter the 6-digit code from your authenticator app
+          </p>
+
+          <!-- ERROR -->
+
+          <div id="errorMessage" class="error-message" role="alert"></div>
+
+          <!-- SUCCESS -->
+
+          <div id="successMessage" class="success-message" role="status"></div>
+
+          <!-- =====================================
+               OTP FORM
+          ====================================== -->
+
+          <form id="otpForm">
+            <div class="otp-inputs" id="otpInputs">
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                autocomplete="one-time-code"
+                class="otp-input"
+                aria-label="Authenticator code digit 1"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="Authenticator code digit 2"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="Authenticator code digit 3"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="Authenticator code digit 4"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="Authenticator code digit 5"
+              />
+
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                class="otp-input"
+                aria-label="Authenticator code digit 6"
+              />
+            </div>
+          </form>
+
+          <!-- =====================================
+               AUTHENTICATOR INFORMATION
+          ====================================== -->
+
+          <div class="auth-help">
+            <span class="auth-help-icon"> i </span>
+
+            <span>
+              Open your authenticator app and enter the current verification
+              code.
+            </span>
+          </div>
+
+          <!-- =====================================
+               CODE REFRESH INFORMATION
+          ====================================== -->
+
+          <div class="code-info">
+            Authenticator codes change every 30 seconds.
+          </div>
+
+          <!-- =====================================
+               BACK
+          ====================================== -->
+
+          <a href="/choose-method.html" class="back-link">
+            ← Back to verification methods
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="/js/login-authenticator-otp.js"></script>
+  </body>
+</html>

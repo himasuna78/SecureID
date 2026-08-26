@@ -1,0 +1,1029 @@
+/* =====================================
+   RESET
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   BODY
+===================================== */
+
+body {
+  min-height: 100vh;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  overflow-x: hidden;
+}
+
+/* =====================================
+   PAGE
+===================================== */
+
+.otp-page {
+  min-height: 100vh;
+
+  display: flex;
+}
+
+/* =====================================
+   LEFT BRAND PANEL
+===================================== */
+
+.brand-panel {
+  width: 40%;
+
+  min-height: 100vh;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: linear-gradient(145deg, #3974ed 0%, #2949d9 55%, #303dd0 100%);
+
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+/* =====================================
+   DECORATIVE CIRCLE - BOTTOM RIGHT
+===================================== */
+
+.brand-panel::before {
+  content: "";
+
+  position: absolute;
+
+  width: 400px;
+  height: 400px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  right: -190px;
+  bottom: -150px;
+}
+
+/* =====================================
+   DECORATIVE CIRCLE - TOP LEFT
+===================================== */
+
+.brand-panel::after {
+  content: "";
+
+  position: absolute;
+
+  width: 240px;
+  height: 240px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  left: -120px;
+  top: -90px;
+}
+
+/* =====================================
+   BRAND CONTENT
+===================================== */
+
+.brand-content {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 100%;
+
+  padding: 20px;
+
+  text-align: center;
+
+  z-index: 2;
+}
+
+/* =====================================
+   BRAND ICON CONTAINER
+===================================== */
+
+.brand-icon {
+  width: 72px;
+  height: 72px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.14);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* =====================================
+   BRAND SHIELD SVG
+===================================== */
+
+.brand-shield {
+  width: 46px;
+  height: 46px;
+
+  display: block;
+}
+
+/* =====================================
+   BRAND TITLE
+===================================== */
+
+.brand-content h1 {
+  font-size: 30px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+
+  margin-bottom: 12px;
+}
+
+/* =====================================
+   BRAND DESCRIPTION
+===================================== */
+
+.brand-content p {
+  font-size: 13px;
+
+  line-height: 1.6;
+
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* =====================================
+   BRAND FOOTER
+===================================== */
+
+.brand-footer {
+  position: absolute;
+
+  left: 0;
+  bottom: 25px;
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 9px;
+
+  color: rgba(255, 255, 255, 0.65);
+
+  z-index: 3;
+}
+
+/* =====================================
+   RIGHT OTP SECTION
+===================================== */
+
+.otp-section {
+  width: 60%;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 40px;
+}
+
+/* =====================================
+   OTP CARD
+===================================== */
+
+.otp-card {
+  width: 100%;
+
+  max-width: 430px;
+
+  text-align: center;
+}
+
+/* =====================================
+   AUTHENTICATOR SECURITY ICON
+===================================== */
+
+.security-icon {
+  width: 62px;
+  height: 62px;
+
+  margin: 0 auto 19px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+
+  border: 1px solid #dbe4ff;
+
+  color: #2945d8;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* =====================================
+   AUTHENTICATOR SVG
+===================================== */
+
+.authenticator-svg {
+  width: 30px;
+  height: 30px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 1.7;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+/* =====================================
+   WRONG AUTHENTICATOR CODE
+===================================== */
+
+.security-icon.auth-error {
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+
+  color: #dc2626;
+
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.06);
+
+  animation: errorIconShake 0.25s ease;
+}
+
+@keyframes errorIconShake {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-3px);
+  }
+
+  50% {
+    transform: translateX(3px);
+  }
+
+  75% {
+    transform: translateX(-2px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* =====================================
+   HEADING
+===================================== */
+
+.otp-card h2 {
+  font-size: 25px;
+
+  font-weight: 700;
+
+  color: #111827;
+
+  margin-bottom: 10px;
+
+  letter-spacing: -0.3px;
+}
+
+/* =====================================
+   SUBTITLE
+===================================== */
+
+.otp-subtitle {
+  max-width: 340px;
+
+  margin: 0 auto 22px;
+
+  color: #6b7280;
+
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+/* =====================================
+   ERROR MESSAGE
+===================================== */
+
+.error-message {
+  display: none;
+
+  width: 100%;
+
+  max-width: 360px;
+
+  margin: 0 auto 16px;
+
+  padding: 9px 12px;
+
+  color: #dc2626;
+
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  border-radius: 6px;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+.error-message.show {
+  display: block;
+
+  animation: messageAppear 0.2s ease;
+}
+
+/* =====================================
+   SUCCESS MESSAGE
+===================================== */
+
+.success-message {
+  display: none;
+
+  width: 100%;
+
+  max-width: 360px;
+
+  margin: 0 auto 16px;
+
+  padding: 9px 12px;
+
+  color: #059669;
+
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+
+  border-radius: 6px;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+.success-message.show {
+  display: block;
+
+  animation: messageAppear 0.2s ease;
+}
+
+@keyframes messageAppear {
+  from {
+    opacity: 0;
+
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   OTP INPUT CONTAINER
+===================================== */
+
+.otp-inputs {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  margin: 0 auto 24px;
+
+  min-height: 48px;
+
+  transition: opacity 0.2s ease;
+}
+
+/* =====================================
+   OTP INPUT
+===================================== */
+
+.otp-input {
+  width: 44px;
+
+  height: 47px;
+
+  padding: 0;
+
+  border: 1px solid #dfe3eb;
+
+  border-radius: 7px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  text-align: center;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  caret-color: #2945d8;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+/* =====================================
+   OTP INPUT HOVER
+===================================== */
+
+.otp-input:hover {
+  border-color: #cbd1dc;
+}
+
+/* =====================================
+   OTP INPUT FOCUS
+===================================== */
+
+.otp-input:focus {
+  border-color: #2945d8;
+
+  box-shadow: 0 0 0 3px rgba(41, 69, 216, 0.08);
+
+  background: #ffffff;
+
+  transform: translateY(-1px);
+}
+
+/* =====================================
+   OTP ERROR STATE
+===================================== */
+
+.otp-inputs.otp-error .otp-input {
+  border-color: #fca5a5;
+
+  background: #fffafa;
+
+  color: #dc2626;
+
+  caret-color: #dc2626;
+}
+
+/* =====================================
+   OTP ERROR FOCUS
+===================================== */
+
+.otp-inputs.otp-error .otp-input:focus {
+  border-color: #dc2626;
+
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+/* =====================================
+   OTP VERIFYING STATE
+===================================== */
+
+.otp-inputs.verifying {
+  opacity: 0.55;
+
+  pointer-events: none;
+}
+
+/* =====================================
+   VERIFYING SPINNER
+===================================== */
+
+.otp-inputs.verifying::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  width: 20px;
+  height: 20px;
+
+  margin-left: -10px;
+  margin-top: -10px;
+
+  border: 2px solid #dbe4ff;
+
+  border-top-color: #2945d8;
+
+  border-radius: 50%;
+
+  animation: otpSpin 0.7s linear infinite;
+
+  z-index: 5;
+}
+
+@keyframes otpSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================
+   DISABLED OTP INPUT
+===================================== */
+
+.otp-input:disabled {
+  cursor: not-allowed;
+
+  background: #fafafa;
+}
+
+/* =====================================
+   AUTHENTICATOR HELP
+===================================== */
+
+.auth-help {
+  width: 100%;
+
+  max-width: 390px;
+
+  margin: 0 auto;
+
+  padding: 12px 14px;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 9px;
+
+  text-align: left;
+
+  background: #f8faff;
+
+  border: 1px solid #e5e9f5;
+
+  border-radius: 7px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  line-height: 1.55;
+}
+
+/* =====================================
+   HELP ICON
+===================================== */
+
+.auth-help-icon {
+  width: 17px;
+  height: 17px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-top: 1px;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+
+  color: #2945d8;
+
+  border: 1px solid #dbe4ff;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+/* =====================================
+   CODE INFORMATION
+===================================== */
+
+.code-info {
+  margin-top: 16px;
+
+  color: #9ca3af;
+
+  font-size: 9px;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+/* =====================================
+   BACK LINK
+===================================== */
+
+.back-link {
+  display: inline-block;
+
+  margin-top: 22px;
+
+  color: #6b7280;
+
+  font-size: 10px;
+
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.back-link:hover {
+  color: #2945d8;
+
+  transform: translateX(-2px);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 850px) {
+  .brand-panel {
+    width: 36%;
+  }
+
+  .otp-section {
+    width: 64%;
+
+    padding: 30px;
+  }
+
+  .brand-content h1 {
+    font-size: 27px;
+  }
+
+  .brand-content p {
+    font-size: 12px;
+  }
+
+  .brand-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .brand-shield {
+    width: 42px;
+    height: 42px;
+  }
+
+  .otp-card h2 {
+    font-size: 23px;
+  }
+
+  .otp-input {
+    width: 42px;
+    height: 46px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+  body {
+    background: #ffffff;
+  }
+
+  /* =================================
+     IMPORTANT:
+     Hide the complete LEFT PANEL
+     ================================= */
+
+  .brand-panel {
+    display: none !important;
+  }
+
+  /* =================================
+     FULL WIDTH OTP SECTION
+     ================================= */
+
+  .otp-page {
+    display: block;
+
+    min-height: 100vh;
+  }
+
+  .otp-section {
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 30px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+  }
+
+  .otp-card {
+    width: 100%;
+
+    max-width: 400px;
+  }
+
+  /* =================================
+     AUTHENTICATOR ICON
+     ================================= */
+
+  .security-icon {
+    width: 58px;
+    height: 58px;
+
+    margin-bottom: 18px;
+  }
+
+  .authenticator-svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* =================================
+     HEADING
+     ================================= */
+
+  .otp-card h2 {
+    font-size: 21px;
+
+    line-height: 1.3;
+
+    margin-bottom: 9px;
+  }
+
+  /* =================================
+     SUBTITLE
+     ================================= */
+
+  .otp-subtitle {
+    max-width: 310px;
+
+    font-size: 10px;
+
+    margin-bottom: 21px;
+  }
+
+  /* =================================
+     ERROR
+     ================================= */
+
+  .error-message {
+    max-width: 350px;
+
+    font-size: 10px;
+
+    margin-bottom: 14px;
+  }
+
+  /* =================================
+     SUCCESS
+     ================================= */
+
+  .success-message {
+    max-width: 350px;
+
+    font-size: 10px;
+
+    margin-bottom: 14px;
+  }
+
+  /* =================================
+     OTP
+     ================================= */
+
+  .otp-inputs {
+    gap: 6px;
+
+    margin-bottom: 23px;
+  }
+
+  .otp-input {
+    width: 43px;
+
+    height: 48px;
+
+    border-radius: 7px;
+
+    font-size: 18px;
+  }
+
+  /* =================================
+     HELP
+     ================================= */
+
+  .auth-help {
+    max-width: 360px;
+
+    padding: 11px 12px;
+
+    font-size: 9px;
+
+    line-height: 1.5;
+  }
+
+  .auth-help-icon {
+    width: 16px;
+    height: 16px;
+
+    font-size: 9px;
+  }
+
+  /* =================================
+     CODE INFO
+     ================================= */
+
+  .code-info {
+    margin-top: 15px;
+
+    font-size: 9px;
+  }
+
+  /* =================================
+     BACK
+     ================================= */
+
+  .back-link {
+    margin-top: 20px;
+
+    font-size: 9px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+  .otp-section {
+    padding: 25px 15px;
+  }
+
+  .otp-card h2 {
+    font-size: 20px;
+  }
+
+  .otp-subtitle {
+    font-size: 9px;
+
+    max-width: 290px;
+  }
+
+  .security-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .authenticator-svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .otp-inputs {
+    gap: 4px;
+  }
+
+  .otp-input {
+    width: 40px;
+
+    height: 46px;
+
+    font-size: 17px;
+  }
+
+  .auth-help {
+    font-size: 8.5px;
+
+    padding: 10px;
+  }
+
+  .code-info {
+    font-size: 8px;
+  }
+
+  .back-link {
+    font-size: 9px;
+  }
+}
+
+/* =====================================
+   VERY SMALL DEVICES
+===================================== */
+
+@media (max-width: 340px) {
+  .otp-section {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .otp-inputs {
+    gap: 3px;
+  }
+
+  .otp-input {
+    width: 38px;
+
+    height: 44px;
+
+    font-size: 16px;
+  }
+
+  .otp-card h2 {
+    font-size: 18px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+
+    transition-duration: 0.01ms !important;
+  }
+}
